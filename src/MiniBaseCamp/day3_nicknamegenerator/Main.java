@@ -11,19 +11,10 @@ public class Main {
         List<String> secondList = List.of("도전적인", "노란색의", "바보같은");
         List<String> thirdList = List.of("돌고래", "개발자", "오랑우탄");
 
-        String first = generateNickname(firstList);
-        String second = generateNickname(secondList);
-        String third = generateNickname(thirdList);
-
-        System.out.println(first + " " + second + " " + third);
-
+        System.out.println(pickRandom(firstList) + pickRandom(secondList) + pickRandom(thirdList));
     }
 
-    private static String generateNickname(List<String> list) {
-
-        Random random = new Random();
-        int randomIndex = random.nextInt(list.size());
-
-        return list.get(randomIndex);
+    private static String pickRandom(List<String> list) {
+        return list.get(new Random().nextInt(list.size()));
     }
 }
