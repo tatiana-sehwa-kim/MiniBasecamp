@@ -31,12 +31,12 @@ public class VendingMachine {
                 throw new IllegalArgumentException("정확한 메뉴명을 입력하세요.");
             }
 
-            pay(userChoice, beverages.get(userChoice));
+            pay(userChoice, beverages.get(userChoice));     // pay로 이동
             break;
         }
     }
 
-    public void pay(String beverage, Integer price) {
+    public void pay(String beverage, Integer price) {       // 결제 메서드
 
         int coin = 0;
         while (coin < price) {
@@ -50,10 +50,10 @@ public class VendingMachine {
             }
         }
 
-        calculateChange(beverage, price, coin);
+        calculateChange(beverage, price, coin);     // 거스름돈 계산
     }
 
-    private static Integer calculateChange(String beverage, Integer price, Integer coin) {
+    private static Integer calculateChange(String beverage, Integer price, Integer coin) {  // 거스름돈 계산
 
         if (price > coin) {
             throw new IllegalArgumentException("돈이 부족합니다.");

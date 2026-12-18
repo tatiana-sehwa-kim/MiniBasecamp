@@ -2,7 +2,7 @@ package MiniBaseCamp.day4_vendingmachine;
 
 public class InputValidator {
 
-    public static int validateCoin(String inputCoin) {
+    public static int validateCoin(String inputCoin) {      // 입력 검증 클래스
 
         try {
             int coin = Integer.parseInt(inputCoin.trim());
